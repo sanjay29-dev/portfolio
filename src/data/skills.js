@@ -24,9 +24,8 @@ export const skillsData = {
     {
       name: "Frontend Development",
       skills: [
-        { name: "React.js", level: "Components & Hooks", inProject: true, projects: ["Hireloop", "PharmaCare"], note: "Modular component architecture, custom hooks & application state" },
+        { name: "React.js", level: "Components & Hooks", inProject: true, projects: ["Hireloop", "PharmaCare"], note: "Modular component architecture, custom hooks, Axios API integration & state management" },
         { name: "Tailwind CSS", level: "Styling & Glassmorphism", inProject: true, projects: ["Hireloop"], note: "Modern dark glassmorphic design systems & responsive utility styling" },
-        { name: "Axios", level: "HTTP Client", inProject: true, projects: ["Hireloop", "PharmaCare"], note: "Asynchronous API integration, Bearer tokens & interceptors" },
         { name: "HTML5 & CSS3", level: "Semantic & Responsive", inProject: true, projects: ["Hireloop", "PharmaCare"], note: "Modern responsive web layouts & accessible structures" }
       ]
     },
@@ -68,7 +67,6 @@ export const skillsData = {
     { id: "mysql", label: "MySQL", x: 650, y: 310, category: "database", inProject: true, projects: ["Hireloop", "PharmaCare"] },
     { id: "react", label: "React.js", x: 330, y: 150, category: "frontend", inProject: true, projects: ["Hireloop", "PharmaCare"] },
     { id: "javascript", label: "JavaScript", x: 260, y: 230, category: "frontend", inProject: true, projects: ["Hireloop", "PharmaCare"] },
-    { id: "axios", label: "Axios", x: 370, y: 80, category: "frontend", inProject: true, projects: ["Hireloop", "PharmaCare"] },
     { id: "sql", label: "SQL", x: 540, y: 340, category: "database", inProject: true, projects: ["Hireloop", "PharmaCare"] },
     { id: "git", label: "Git / GitHub", x: 320, y: 320, category: "tools", inProject: true, projects: ["Hireloop", "PharmaCare"] },
     { id: "maven", label: "Maven", x: 440, y: 350, category: "tools", inProject: true, projects: ["Hireloop", "PharmaCare"] },
@@ -82,8 +80,7 @@ export const skillsData = {
     { from: "spring-boot", to: "jpa" },
     { from: "jpa", to: "hibernate" },
     { from: "hibernate", to: "mysql" },
-    { from: "react", to: "axios" },
-    { from: "axios", to: "rest" },
+    { from: "react", to: "rest" },
     { from: "react", to: "javascript" },
     { from: "java", to: "maven" },
     { from: "rest", to: "postman" },
