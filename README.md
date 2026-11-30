@@ -38,7 +38,7 @@
 
 1. **Hero & On-Page Resume Viewer:** Direct preview modal (`ResumeModal`) triggered from both the top navigation bar and Hero/mobile buttons, rendering the resume cleanly via PDF.js without browser editing toolbars alongside a one-click PDF download button.
 2. **Recruiter Snapshot Strip:** High-level summary of stack, projects, training, and academic background.
-3. **Interactive Skills Ecosystem:** SVG graph mapping dependencies between Java, Spring Boot, Security, JPA, Hibernate, React, MySQL, and AWS with responsive category breakdown cards.
+3. **Interactive Skills Ecosystem:** SVG graph mapping dependencies between Java, Spring Boot, Security, JPA, Hibernate, React, MySQL, AWS, and AI coding agents with 6 categorized breakdown cards (Core, Backend, Frontend, Databases, Cloud & Tools, AI-Assisted Development).
 4. **Featured Projects Grid:** Side-by-side presentation of Hireloop and PharmaCare linking to in-depth engineering case studies.
 5. **Experience & Training:** Chronological timeline covering 9-month Java Full Stack training at QSpiders, 3-month online Java development internship at Internshala, and 2-month on-campus AWS Cloud Computing Internship with HTGE (EC2, IAM, S3, load balancing, and instance backups).
 6. **Education:** Dedicated section detailing B.Tech in Information Technology from Adhiparasakthi College of Engineering (APCE), `CGPA 8.12 / 10`, and core CS coursework.

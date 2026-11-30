@@ -45,10 +45,20 @@ export const skillsData = {
         { name: "Postman", level: "API Testing", inProject: true, projects: ["Hireloop", "PharmaCare"], note: "Endpoint validation & role-based token testing" },
         { name: "AWS (EC2, S3, IAM)", level: "Cloud Basics", inProject: false, note: "Hands-on during HTGE internship" }
       ]
+    },
+    {
+      name: "AI-Assisted Development",
+      skills: [
+        { name: "AI Coding Agents", level: "Autonomous Workflows", inProject: true, projects: ["Hireloop", "PharmaCare"], note: "Google Antigravity & OpenAI Codex for rapid scaffolding, multi-file code execution, refactoring, and accelerated development pace" },
+        { name: "AI Assistants & LLMs", level: "Research & Reasoning", inProject: true, projects: ["Hireloop", "PharmaCare"], note: "ChatGPT, Claude & Gemini for rapid technology learning, architecture design, and technical problem-solving" },
+        { name: "AI-Driven Debugging", level: "Troubleshooting", inProject: true, projects: ["Hireloop", "PharmaCare"], note: "Accelerating root-cause isolation, stack trace analysis, and edge-case resolution across Spring Boot and React" },
+        { name: "Test Case Generation", level: "Quality & Testing", inProject: true, projects: ["Hireloop", "PharmaCare"], note: "Synthesizing comprehensive test suites, mock data payloads, and boundary-condition validation" }
+      ]
     }
   ],
   // Graph coordinates for interactive ecosystem
   graphNodes: [
+    { id: "ai-agents", label: "AI Agents", x: 240, y: 100, category: "ai", inProject: true, projects: ["Hireloop", "PharmaCare"] },
     { id: "java", label: "Java", x: 450, y: 220, category: "core", isCenter: true, inProject: true, projects: ["Hireloop", "PharmaCare"] },
     { id: "spring-boot", label: "Spring Boot", x: 550, y: 220, category: "backend", isCenter: true, inProject: true, projects: ["Hireloop", "PharmaCare"] },
     { id: "security", label: "Spring Security", x: 480, y: 150, category: "backend", inProject: true, projects: ["Hireloop"] },
@@ -78,6 +88,8 @@ export const skillsData = {
     { from: "java", to: "maven" },
     { from: "rest", to: "postman" },
     { from: "mysql", to: "sql" },
-    { from: "spring-boot", to: "aws" }
+    { from: "spring-boot", to: "aws" },
+    { from: "ai-agents", to: "react" },
+    { from: "ai-agents", to: "java" }
   ]
 };

@@ -12,7 +12,7 @@ export default function Skills() {
           <SectionHeading
             index="02"
             title="Technical Skills & Ecosystem"
-            subtitle="Centered around Java and Spring Boot backend architecture, spanning full-stack React integration and MySQL data storage."
+            subtitle="Centered around Java and Spring Boot backend architecture, spanning full-stack React integration, MySQL data storage, and AI-accelerated engineering workflows."
           />
         </Reveal>
 
