@@ -42,7 +42,7 @@
 4. **Featured Projects Grid:** Side-by-side presentation of Hireloop and PharmaCare linking to in-depth engineering case studies.
 5. **Experience & Training:** Chronological timeline covering 9-month Java Full Stack training at QSpiders, 3-month online Java development internship at Internshala, and 2-month on-campus AWS Cloud Computing Internship with HTGE (EC2, IAM, S3, load balancing, and instance backups).
 6. **Education:** Dedicated section detailing B.Tech in Information Technology from Adhiparasakthi College of Engineering (APCE), `CGPA 8.12 / 10`, and core CS coursework.
-7. **Certifications & Training:** Interactive 3-column grid of 6 verified technical credentials with an in-modal, toolbar-free high-DPI document viewer (`CertificateModal`) featuring Internshala, Infosys Springboard, HTGE, and NPTEL Big Data Computing.
+7. **Certifications & Training:** Interactive 3-column grid of 7 verified technical credentials with an in-modal, toolbar-free high-DPI document viewer (`CertificateModal`) featuring QSpiders Java Full Stack, Internshala, Infosys Springboard, HTGE, and NPTEL Big Data Computing.
 8. **Contact:** Live form integrated with Formspree with instant email alerts and direct one-click email copying.
 
 ---
@@ -60,6 +60,7 @@ portfolio/
 │     ├─ profile/photo.png                # Developer photo
 │     ├─ resume/Sanjay_V_Resume.pdf       # Public portfolio resume PDF
 │     ├─ certificates/                    # Verified credential documents
+│     │  ├─ qspiders-java-full-stack.pdf  # QSpiders Java Full Stack Development
 │     │  ├─ core-java-ai.pdf              # Internshala Core Java
 │     │  ├─ infosys-spring-basics.pdf     # Infosys Spring 5 Basics
 │     │  ├─ infosys-spring-data-jpa.pdf   # Infosys Spring Data JPA
@@ -77,7 +78,7 @@ portfolio/
 │  │  ├─ skills.js                        # Tech skills & SVG ecosystem nodes/edges
 │  │  ├─ projects.js                      # Full case studies (Hireloop & PharmaCare)
 │  │  ├─ experience.js                    # Industry experience & education records
-│  │  └─ certifications.js                # 6 verified credentials with verification links
+│  │  └─ certifications.js                # 7 verified credentials with verification links
 │  ├─ components/
 │  │  ├─ layout/                          # Navbar, Footer, MobileMenu, PageTransition
 │  │  ├─ ui/                              # Button, Card, Tag, Tooltip, SectionHeading, Reveal, CleanPdfViewer, ResumeModal, CertificateModal

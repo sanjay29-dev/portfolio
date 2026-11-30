@@ -1,5 +1,16 @@
 export const certificationsData = [
   {
+    id: "qspiders-java-full-stack",
+    title: "Java Full Stack Development",
+    issuer: "QSpiders",
+    year: "2026",
+    link: "https://www.jspiders.com",
+    credentialId: "JSP-26-5339",
+    fileUrl: "/media/certificates/qspiders-java-full-stack.pdf",
+    fileType: "pdf",
+    description: "Professional course covering Core Java, Advance Java, Web Technology, and SQL completed at QSpiders / JSpiders Software Training Institute."
+  },
+  {
     id: "core-java-ai",
     title: "Core Java with AI",
     issuer: "Internshala",

@@ -17,7 +17,7 @@ export default function Certifications() {
           <SectionHeading
             index="06"
             title="Certifications & Training"
-            subtitle="Verified technical certifications spanning Core Java, Spring Boot architecture, Data JPA, REST APIs, Cloud, and NPTEL distributed computing."
+            subtitle="Verified technical certifications spanning Java Full Stack development, Spring Boot architecture, Data JPA, REST APIs, Cloud, and NPTEL distributed computing."
           />
         </Reveal>
 
